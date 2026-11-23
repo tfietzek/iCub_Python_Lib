@@ -1,8 +1,10 @@
 This Repository contains Python methods to interact via YARP with the iCub and to control objects in the iCub or gazebo simulator.
 It is organized in "libraries":
 
-1. gazebo_world_controller.py
-    - Methods to control the world port in the gazebo-simulator (e.g. import complex models)
+1. gz_world_controller.py
+    - Methods to control the world of the modern gazebo simulator (gz sim), e.g. create objects or import complex models
+    - based on gz-transport (python package gz-transport-python)
+    - gazebo_world_controller.py (gazebo-classic) is deprecated and replaced by gz_world_controller.py
 
 2. iCubSim_model_groups_control.py
     - Methods to control multi-mesh-models in the iCubSim-simulator

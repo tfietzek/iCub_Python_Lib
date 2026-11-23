@@ -4,7 +4,14 @@
     Class to control the environment in the gazebo simulator, for example simple object manipulation.
     The basis is given for object manipulation in: http://www.icub.org/software_documentation/icub_python_simworld_control.html (Marek Rucinski).
     This is adapted to the gazebo simulator.
+
+    !!! DEPRECATED: for gazebo-classic only; use gz_world_controller.py for the modern gazebo simulator (gz sim) !!!
 """
+
+import warnings
+
+warnings.warn("gazebo_world_controller is deprecated (gazebo-classic), use gz_world_controller instead",
+              DeprecationWarning, stacklevel=2)
 
 
 import numpy as np
